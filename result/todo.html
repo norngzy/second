@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <title>To Do list</title>
+    <link rel="shortcut icon" href="../image_video/images/favicon/todo_favicon.png" type="image/x-icon">
+</head>
+<body>
+    <div id="wrap">
+        <div id="header">
+            <h1><a href="./todo.html">To Do</a></h1>
+            <div id="gnb">
+                <!-- #top 아이디 / #임시링크 -->
+                <h2><a href="#"><img src="./todo_images/search.png" alt="검색"></a></h2>
+                <h2><a href="#"><img src="./todo_images/menu.png" alt="전체 메뉴"></a></h2>
+            </div>
+        </div>
+        <div class="tab_menu">
+            <h2><a href="#all_con">All(3)</a></h2>
+            <h2><a href="">Today(0)</a></h2>
+        </div>
+        <div class="tab_contents" id="all_con">
+            <div class="contents1">
+                <a href="#" class="date">12.31</a>
+                <a href="#">매일 책 15분 읽기 목표</a>
+            </div>
+            <div class="contents2">
+                <a href="#" class="date">01.01</a>
+                <a href="#">치과 스케일링 하기</a>
+            </div>
+            <div class="contents3">
+                <a href="#" class="date">01.02</a>
+                <a href="#">새해 다이어리 구입하기</a>
+            </div>
+        </div>
+        <div id="write_wrap">
+            <p class="contents">add a new task</p>
+            <a href="#" id="confirm_btn"><img src="./todo_images/enter.png" alt="등록하기"></a>
+        </div>
+        <a href="#" id="write_fab"><img src="./todo_images/new_btn_disable.png" alt="할일등록"></a>
+        <!-- fab=floating action button -->
+    </div>
+    <hr>
+    <!-- 복습용 -->
+    <!-- <div id="wrap"> -->
+        <div id="header">
+            <h1>To Do</h1>
+            <div id="gnb">
+                <h2>검색</h2>
+                <h2>메뉴</h2>
+            </div>
+        </div>
+        <div class="tab_menu">
+            <h3>All(3)</h3>
+            <h3>Today(0)</h3>
+        </div>
+        <div class="tab_list">
+            <div class="tab_contents1">
+                <p class="date">12.31</p>
+                <p>매일책15분읽기목표</p>
+            <div class="tab_contents2">
+                <p class="date">01.01</p>
+                <p>치과 스케일링하기</p>
+            <div class="tab_contents3">
+                <p class="date">01.02</p>
+                <p>새해다이어리사기</p>
+            </div>
+        </div>
+            </div>
+        </div>
+        <div id="write wrap">
+            <p class="contents">add a new task</p>
+            <p id="btn">등록</p>
+        </div>
+    </div>
+</body>
+</html>
